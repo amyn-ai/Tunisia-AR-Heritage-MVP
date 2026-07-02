@@ -22,6 +22,7 @@ with col2:
     # Using an emoji for the flag since it's built-in, 
     # or you can use st.image("url_to_flag_image")
     st.markdown("## 🇹🇳 Tunisia")
+    
 
 st.markdown("---")
 
