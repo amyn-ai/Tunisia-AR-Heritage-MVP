@@ -2,12 +2,15 @@
 
 <div align="center">
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-238636?style=for-the-badge&logo=github&logoColor=white)](https://amyn-ai.github.io/Tunisia-AR-Heritage-MVP/)
 ![WebAR](https://img.shields.io/badge/WebAR-A--Frame%20%2B%20AR.js-EF2D5E?style=for-the-badge&logo=aframe&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20FR%20%7C%20AR-fbbf24?style=for-the-badge)
 
 **A multilingual WebAR cultural heritage prototype celebrating ancient Tunisian civilizations, accompanied by an interactive Streamlit data visualization dashboard.**
+
+[Open Live Demo](https://amyn-ai.github.io/Tunisia-AR-Heritage-MVP/)
 
 </div>
 
